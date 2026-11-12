@@ -6,6 +6,18 @@
 // Records are sent in small batches to the "วัดความเร็วแอป" sheet. Nothing a
 // user typed, no PIN and no page data is included. It switches itself off at
 // PERF_UNTIL; remove this module and its hooks after the analysis.
+//
+// STATUS (12 Nov 2026): collection has STOPPED (it ended by itself at the end of
+// 11 Nov). The code is KEPT on purpose, at the owner's request, so measuring can be
+// switched on again later. Results of both rounds (11-26 Oct and 28 Oct-11 Nov) are
+// in SPEED_BASELINE_2026-10-27.md in the project folder.
+//   To measure again: move PERF_UNTIL here AND PWA_PERF_UNTIL_ in 44_PerfLog.gs
+//   to the new end date, bump the perf.js ?v= (js/app.js, worker/worker.js and both
+//   service-worker.js files), deploy GAS to every deployment and publish the PWA.
+//   To remove for good (only when the owner says so): delete 44_PerfLog.gs, this file, the
+//   pwaPerfStamp_ call in 04_WebApp.gs, the 'perfLog' route and its two mentions in
+//   36_PwaApi.gs, the perf imports/calls in js/app.js and worker/worker.js, and the
+//   "วัดความเร็วแอป" sheet if it is no longer wanted.
 const PERF_UNTIL=Date.parse("2026-11-12T00:00:00+07:00");
 const MAX_QUEUE=300,BATCH=60,FLUSH_MS=45000;
 export const perfOn=()=>Date.now()<PERF_UNTIL;
