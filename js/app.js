@@ -1,4 +1,4 @@
-import {ApiClient} from "./api.js?v=api-v33";
+import {ApiClient} from "./api.js?v=api-v34";
 import {renderPos,resumePosQueue,posQueueSignOut} from "./pos.js?v=pos-v32";
 import {renderProduct} from "./product.js?v=product-v8";
 import {renderStock} from "./stock.js?v=stock-v7";
@@ -6,7 +6,7 @@ import {renderExpense} from "./expense.js?v=expense-v22";
 import {renderPreorder} from "./preorder.js?v=preorder-v23";
 import {renderOutsource} from "./outsource.js?v=outsource-v9";
 import {renderReport} from "./report.js?v=report-v21";
-import {renderSettings} from "./settings.js?v=settings-v15";
+import {renderSettings} from "./settings.js?v=settings-v16";
 import {renderWorkshop,resumeWorkshopQueue} from "./workshop.js?v=workshop-v63";
 import {renderClaim} from "./claim.js?v=claim-v6";
 import {renderBarcode} from "./barcode.js?v=barcode-v5";

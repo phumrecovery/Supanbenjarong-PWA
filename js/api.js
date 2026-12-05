@@ -353,6 +353,7 @@ export class ApiClient {
   settingsDeleteOption(session,row){return this.request({action:"settingsDeleteOption",session,row},30000);}
   settingsToggleMaterial(session,row){return this.request({action:"settingsToggleMaterial",session,row},30000);}
   settingsStoreLayout(session){return this.request({action:"settingsStoreLayout",session},30000);}
+  settingsSaveVat(session,data){return this.request({action:"settingsSaveVat",session,data},30000);}
   settingsSaveStoreLayout(session,data){return this.request({action:"settingsSaveStoreLayout",session,data},30000);}
   settingsSaveLocation(session,data){return this.request({action:"settingsSaveLocation",session,data},30000);}
   settingsResetWorkerPin(session,workerName){return this.request({action:"settingsResetWorkerPin",session,workerName},60000);}
